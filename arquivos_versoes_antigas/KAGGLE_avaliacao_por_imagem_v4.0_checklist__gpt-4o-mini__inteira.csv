@@ -1,0 +1,406 @@
+﻿arquivo,rotulo_principal,rotulos_todos,vlm_principal,vlm_acionados_sev>=min,vlm_todos_com_severidade,faltou_estrito,faltou_fundido,acerto_principal_estrito
+brasiliana_0001,Mancha,Baixa resolução; Desbotamento; Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2; Ruído/Granulação:2,,,1
+brasiliana_0002,Baixa resolução,Baixa resolução; Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+brasiliana_0003,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+brasiliana_0004,Desbotamento,Desbotamento,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2,,,0
+brasiliana_0005,Mancha,Desbotamento; Dobra/Vinco; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:1,Dobra/Vinco,Dobra/Vinco,0
+brasiliana_0006,Ruído/Granulação,Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+brasiliana_0007,Baixa resolução,Baixa resolução; Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+brasiliana_0008,Descoloração,Baixa resolução; Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:1,,,1
+brasiliana_0009,Ruído/Granulação,Desbotamento; Mancha; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+brasiliana_0010,Mancha,Baixa resolução; Desbotamento; Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2,,,1
+brasiliana_0011,Mancha,Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2; Ruído/Granulação:2,,,1
+brasiliana_0012,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:1,,,0
+brasiliana_0013,Mancha,Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2,,,1
+brasiliana_0014,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,1
+brasiliana_0015,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:1,,,1
+brasiliana_0016,Ruído/Granulação,Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+brasiliana_0017,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+brasiliana_0018,Desbotamento,Desbotamento,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1,,,0
+brasiliana_0019,Ruído/Granulação,Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+brasiliana_0020,Mancha,Mancha,Mancha,Baixa resolução; Descoloração; Mancha,Baixa resolução:2; Descoloração:2; Mancha:2,,,1
+brasiliana_0021,Desbotamento,Desbotamento,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+brasiliana_0022,Mancha,Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2; Ruído/Granulação:2,,,1
+brasiliana_0023,Mancha,Desbotamento; Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2,,,1
+brasiliana_0024,Mancha,Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2,,,1
+brasiliana_0025,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1,,,0
+brasiliana_0026,Mancha,Mancha,Baixa resolução,Baixa resolução; Mancha,Baixa resolução:2; Mancha:1,,,0
+brasiliana_0027,Desbotamento,Desbotamento,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:1,,,0
+brasiliana_0028,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,1
+brasiliana_0029,Ruído/Granulação,Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2,Ruído/Granulação,Ruído/Granulação,0
+brasiliana_0030,Desbotamento,Desbotamento,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,1
+brasiliana_0031,Mancha,Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2; Ruído/Granulação:2,,,1
+brasiliana_0032,Mancha,Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2,,,1
+brasiliana_0033,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+brasiliana_0034,Ruído/Granulação,Ruído/Granulação,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2; Ruído/Granulação:2,,,0
+brasiliana_0035,Mancha,Baixa resolução; Desbotamento; Mancha,Rasgo,Baixa resolução; Desbotamento; Descoloração; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Rasgo:2; Ruído/Granulação:2,Mancha,Mancha,0
+brasiliana_0036,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,Rasgo,Rasgo,0
+brasiliana_0037,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1,,,1
+brasiliana_0038,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,Rasgo,Rasgo,0
+brasiliana_0039,Dobra/Vinco,Baixa resolução; Desbotamento; Dobra/Vinco,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+brasiliana_0040,Descoloração,Descoloração; Dobra/Vinco; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1,Dobra/Vinco,Dobra/Vinco,1
+brasiliana_0041,Baixa resolução,Baixa resolução; Desbotamento; Mancha,Descoloração,Baixa resolução; Descoloração; Ruído/Granulação,Baixa resolução:2; Descoloração:2; Ruído/Granulação:2,Desbotamento; Mancha,Mancha,0
+brasiliana_0042,Mancha,Baixa resolução; Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:3; Descoloração:3; Mancha:2; Ruído/Granulação:2,,,0
+brasiliana_0043,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1,,,1
+brasiliana_0044,Rasgo,Descoloração; Mancha; Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Mancha; Rasgo,Mancha; Rasgo,0
+brasiliana_0045,Dobra/Vinco,Descoloração; Dobra/Vinco; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:3; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,,,0
+brasiliana_0046,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+brasiliana_0047,Baixa resolução,Baixa resolução,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2; Ruído/Granulação:2,,,0
+brasiliana_0048,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Rasgo,Rasgo,0
+brasiliana_0049,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,Rasgo,Rasgo,0
+brasiliana_0050,Ruído/Granulação,Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+brasiliana_0051,Dobra/Vinco,Baixa resolução; Desbotamento; Dobra/Vinco,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,,,0
+brasiliana_0052,Ruído/Granulação,Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+brasiliana_0053,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:3; Descoloração:3; Mancha:2; Ruído/Granulação:2,Rasgo,Rasgo,0
+brasiliana_0054,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+brasiliana_0055,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2,,,0
+brasiliana_0056,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+brasiliana_0057,Ruído/Granulação,Ruído/Granulação,Mancha,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:2; Ruído/Granulação:2,,,0
+brasiliana_0058,Baixa resolução,Baixa resolução,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,0
+brasiliana_0059,Dobra/Vinco,Dobra/Vinco,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+brasiliana_0060,Dobra/Vinco,Dobra/Vinco,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+brasiliana_0061,Dobra/Vinco,Dobra/Vinco; Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:2; Ruído/Granulação:2,,,0
+brasiliana_0062,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+brasiliana_0063,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:1,Rasgo,Rasgo,0
+brasiliana_0064,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+brasiliana_0065,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1,,,0
+brasiliana_0066,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Rasgo,Rasgo,0
+brasiliana_0067,Ruído/Granulação,Ruído/Granulação,Mancha,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:2; Ruído/Granulação:2,,,0
+brasiliana_0068,Mancha,Mancha,Mancha,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:2; Ruído/Granulação:2,,,1
+brasiliana_0069,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,0
+brasiliana_0071,Dobra/Vinco,Dobra/Vinco,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,,,0
+brasiliana_0072,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Ruído/Granulação:2,Mancha,Mancha,0
+brasiliana_0073,Dobra/Vinco,Dobra/Vinco,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+brasiliana_0074,Rasgo,Rasgo,Desbotamento,Baixa resolução; Desbotamento; Mancha,Baixa resolução:2; Desbotamento:2; Mancha:1; Ruído/Granulação:1,Rasgo,Rasgo,0
+brasiliana_0075,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:1,Rasgo,Rasgo,0
+brasiliana_0076,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:1; Ruído/Granulação:2,,,0
+brasiliana_0077,Dobra/Vinco,Dobra/Vinco,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+brasiliana_0078,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,Rasgo,Rasgo,0
+brasiliana_0079,Dobra/Vinco,Dobra/Vinco,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+brasiliana_0080,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,Rasgo,Rasgo,0
+brasiliana_0081,Rasgo,Rasgo,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Rasgo,Rasgo,0
+brasiliana_0082,Mancha,Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,0
+brasiliana_0083,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,1
+brasiliana_0084,Dobra/Vinco,Dobra/Vinco,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+brasiliana_0085,Baixa resolução,Baixa resolução,Mancha,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:2; Ruído/Granulação:2,,,0
+brasiliana_0086,Baixa resolução,Baixa resolução,Desbotamento,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:3; Desbotamento:3; Descoloração:2; Mancha:2; Ruído/Granulação:2,,,0
+brasiliana_0087,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,Rasgo,Rasgo,0
+brasiliana_0088,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+brasiliana_0089,Dobra/Vinco,Dobra/Vinco,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Mancha:1; Rasgo:2; Ruído/Granulação:2,,,0
+brasiliana_0090,Descoloração,Descoloração,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2; Ruído/Granulação:2,,,0
+brasiliana_0091,Ruído/Granulação,Ruído/Granulação,Mancha,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:2; Ruído/Granulação:2,,,0
+brasiliana_0092,Mancha,Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2; Ruído/Granulação:2,,,1
+brasiliana_0093,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2,Mancha,Mancha,0
+brasiliana_0094,Ruído/Granulação,Ruído/Granulação,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2; Ruído/Granulação:2,,,0
+brasiliana_0095,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+brasiliana_0096,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:1,,,0
+brasiliana_0097,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,Rasgo,Rasgo,0
+brasiliana_0098,Rasgo,Rasgo,Rasgo,Baixa resolução; Desbotamento; Mancha; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:2; Rasgo:2; Ruído/Granulação:2,,,1
+brasiliana_0099,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,Rasgo,Rasgo,0
+brasiliana_0100,Rasgo,Rasgo,Mancha,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:2; Ruído/Granulação:2,Rasgo,Rasgo,0
+brasiliana_0101,Rasgo,Rasgo,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Rasgo:2; Ruído/Granulação:2,,,1
+kaggle_rosto_0001,Desbotamento,Desbotamento,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+kaggle_rosto_0002,Mancha,Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Mancha,Mancha,0
+kaggle_rosto_0005,Baixa resolução,Baixa resolução; Dobra/Vinco,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Ruído/Granulação:2,,,0
+kaggle_rosto_0007,Mancha,Mancha; Ruído/Granulação,Mancha,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:2; Ruído/Granulação:2,,,1
+kaggle_rosto_0008,Mancha,Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,0
+kaggle_rosto_0010,Baixa resolução,Baixa resolução; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Mancha,Mancha,0
+kaggle_rosto_0011,Múltiplos danos,Descoloração; Dobra/Vinco; Rasgo,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Mancha:2; Rasgo:2; Ruído/Granulação:2,,,
+kaggle_rosto_0012,Desbotamento,Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,0
+kaggle_rosto_0015,Múltiplos danos,Descoloração; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Descoloração; Mancha,Mancha,
+kaggle_rosto_0023,Dobra/Vinco,Dobra/Vinco,Baixa resolução,Baixa resolução,Baixa resolução:2,Dobra/Vinco,Dobra/Vinco,0
+kaggle_rosto_0024,Baixa resolução,Baixa resolução,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+kaggle_rosto_0028,Mancha,Descoloração; Mancha,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:1; Ruído/Granulação:2,Descoloração,,0
+kaggle_rosto_0029,Dobra/Vinco,Dobra/Vinco,Baixa resolução,Baixa resolução,Baixa resolução:2; Ruído/Granulação:1,Dobra/Vinco,Dobra/Vinco,0
+kaggle_rosto_0030,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+kaggle_rosto_0031,Mancha,Mancha,Baixa resolução,Baixa resolução,Baixa resolução:2,Mancha,Mancha,0
+kaggle_rosto_0039,Múltiplos danos,Baixa resolução; Descoloração; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,
+kaggle_rosto_0044,Descoloração,Descoloração,Desbotamento,Baixa resolução; Desbotamento,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:1,Descoloração,,0
+kaggle_rosto_0045,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,1
+kaggle_rosto_0046,Mancha,Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Mancha,Mancha,0
+kaggle_rosto_0047,Múltiplos danos,Dobra/Vinco; Rasgo,Rasgo,Rasgo,Rasgo:2,Dobra/Vinco,Dobra/Vinco,
+kaggle_rosto_0050,Rasgo,Rasgo,Rasgo,Baixa resolução; Dobra/Vinco; Rasgo; Ruído/Granulação,Baixa resolução:2; Dobra/Vinco:2; Rasgo:3; Ruído/Granulação:2,,,1
+kaggle_rosto_0051,Mancha,Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2; Ruído/Granulação:2,,,1
+kaggle_rosto_0052,Mancha,Baixa resolução; Mancha,Mancha,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:2; Ruído/Granulação:2,,,1
+kaggle_rosto_0054,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Ruído/Granulação:2,Mancha,Mancha,0
+kaggle_rosto_0055,Desbotamento,Baixa resolução; Desbotamento,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+kaggle_rosto_0057,Descoloração,Descoloração; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,1
+kaggle_rosto_0060,Rasgo,Rasgo,Rasgo,Baixa resolução; Rasgo,Baixa resolução:2; Rasgo:3,,,1
+kaggle_rosto_0063,Descoloração,Descoloração; Dobra/Vinco,Dobra/Vinco,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Mancha:2; Ruído/Granulação:2,,,0
+kaggle_rosto_0065,Descoloração,Descoloração; Rasgo,Descoloração,Desbotamento; Descoloração; Mancha,Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:1,Rasgo,Rasgo,1
+kaggle_rosto_0066,Múltiplos danos,Descoloração; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,,,
+kaggle_rosto_0067,Desbotamento,Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,,,0
+kaggle_rosto_0075,Baixa resolução,Baixa resolução,Baixa resolução,Baixa resolução,Baixa resolução:2,,,1
+kaggle_rosto_0084,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+kaggle_rosto_0086,Descoloração,Baixa resolução; Descoloração,Desbotamento,Baixa resolução; Desbotamento,Baixa resolução:2; Desbotamento:2; Descoloração:1,Descoloração,,0
+kaggle_rosto_0088,Rasgo,Rasgo,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Mancha:2; Rasgo:2; Ruído/Granulação:2,,,1
+kaggle_rosto_0090,Dobra/Vinco,Dobra/Vinco,Rasgo,Baixa resolução; Rasgo; Ruído/Granulação,Baixa resolução:2; Rasgo:3; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+kaggle_rosto_0103,Baixa resolução,Baixa resolução,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,0
+kaggle_rosto_0116,Desbotamento,Desbotamento,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:1,,,0
+kaggle_rosto_0117,Desbotamento,Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,1
+kaggle_rosto_0122,Descoloração,Descoloração; Dobra/Vinco,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,1
+kaggle_rosto_0126,Ruído/Granulação,Ruído/Granulação,Baixa resolução,Baixa resolução; Ruído/Granulação,Baixa resolução:3; Ruído/Granulação:2,,,0
+kaggle_rosto_0132,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+kaggle_rosto_0137,Outro,Baixa resolução; Outro,Baixa resolução,Baixa resolução,Baixa resolução:3,Outro,Outro,0
+kaggle_rosto_0151,Outro,Baixa resolução; Outro,Ruído/Granulação,Baixa resolução; Ruído/Granulação,Baixa resolução:2; Ruído/Granulação:2,Outro,Outro,0
+kaggle_rosto_0159,Baixa resolução,Baixa resolução,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,0
+kaggle_rosto_0161,Dobra/Vinco,Dobra/Vinco,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Ruído/Granulação:2,,,0
+kaggle_rosto_0162,Dobra/Vinco,Dobra/Vinco,Rasgo,Desbotamento; Dobra/Vinco; Rasgo; Ruído/Granulação,Desbotamento:2; Dobra/Vinco:2; Rasgo:2; Ruído/Granulação:2,,,0
+kaggle_rosto_0165,Desbotamento,Desbotamento,Descoloração,Desbotamento; Descoloração,Desbotamento:2; Descoloração:2; Ruído/Granulação:1,,,0
+kaggle_rosto_0167,Rasgo,Mancha; Rasgo; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,Rasgo,Rasgo,0
+kaggle_rosto_0172,Descoloração,Descoloração; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Descoloração,,0
+kaggle_rosto_0175,Descoloração,Descoloração; Ruído/Granulação,Descoloração,Baixa resolução; Descoloração,Baixa resolução:2; Descoloração:2,Ruído/Granulação,Ruído/Granulação,1
+kaggle_rosto_0186,Baixa resolução,Baixa resolução,Ruído/Granulação,Baixa resolução; Ruído/Granulação,Baixa resolução:2; Ruído/Granulação:2,,,0
+kaggle_rosto_0200,Descoloração,Descoloração; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,,,1
+wikimedia_0037,Desbotamento,Desbotamento; Dobra/Vinco; Rasgo,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Rasgo,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Rasgo:2,,,0
+wikimedia_0038,Desbotamento,Desbotamento,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,1
+wikimedia_0039,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0040,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,1
+wikimedia_0041,Múltiplos danos,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Mancha,Mancha,
+wikimedia_0042,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Mancha,Mancha,1
+wikimedia_0043,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,1
+wikimedia_0044,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Mancha,Mancha,1
+wikimedia_0045,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0046,Baixa resolução,Baixa resolução; Rasgo,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Rasgo,Rasgo,0
+wikimedia_0047,Desbotamento,Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Mancha,Mancha,1
+wikimedia_0048,Desbotamento,Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Mancha,Mancha,1
+wikimedia_0049,Desbotamento,Desbotamento,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,1
+wikimedia_0050,Baixa resolução,Baixa resolução; Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:3; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0051,Múltiplos danos,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:1; Ruído/Granulação:2,,,
+wikimedia_0052,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0053,Baixa resolução,Baixa resolução; Desbotamento,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,0
+wikimedia_0054,Desbotamento,Desbotamento,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,1
+wikimedia_0055,Mancha,Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0056,Múltiplos danos,Baixa resolução; Desbotamento,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,
+wikimedia_0057,Desbotamento,Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,1
+wikimedia_0058,Desbotamento,Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,1
+wikimedia_0059,Desbotamento,Desbotamento; Mancha; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,1
+wikimedia_0060,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,1
+wikimedia_0061,Múltiplos danos,Baixa resolução; Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:1; Ruído/Granulação:2,,,
+wikimedia_0062,Baixa resolução,Baixa resolução; Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:3; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0063,Desbotamento,Desbotamento,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Ruído/Granulação:2,,,0
+wikimedia_0064,Múltiplos danos,Desbotamento; Rasgo,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Rasgo:2; Ruído/Granulação:2,,,
+wikimedia_0065,Desbotamento,Desbotamento,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0066,Múltiplos danos,Baixa resolução; Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,
+wikimedia_0067,Desbotamento,Baixa resolução; Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Mancha,Mancha,1
+wikimedia_0068,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,1
+wikimedia_0069,Múltiplos danos,Baixa resolução; Desbotamento; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,
+wikimedia_0070,Desbotamento,Baixa resolução; Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0071,Múltiplos danos,Baixa resolução; Desbotamento; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,
+wikimedia_0072,Descoloração,Baixa resolução; Descoloração; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2,Mancha,Mancha,1
+wikimedia_0073,Múltiplos danos,Baixa resolução; Desbotamento; Rasgo; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:3; Desbotamento:3; Descoloração:3,Rasgo; Ruído/Granulação,Rasgo; Ruído/Granulação,
+wikimedia_0074,Múltiplos danos,Descoloração; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,
+wikimedia_0075,Múltiplos danos,Desbotamento; Mancha; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,
+wikimedia_0076,Múltiplos danos,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:3; Desbotamento:3; Descoloração:2; Mancha:2; Ruído/Granulação:2,,,
+wikimedia_0077,Descoloração,Baixa resolução; Descoloração; Mancha,Descoloração,Desbotamento; Descoloração,Baixa resolução:1; Desbotamento:2; Descoloração:2; Ruído/Granulação:1,Baixa resolução; Mancha,Baixa resolução; Mancha,1
+wikimedia_0078,Descoloração,Descoloração; Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2,Rasgo,Rasgo,1
+wikimedia_0079,Desbotamento,Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Mancha,Mancha,1
+wikimedia_0080,Múltiplos danos,Descoloração; Mancha; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,
+wikimedia_0081,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,1
+wikimedia_0082,Múltiplos danos,Baixa resolução; Desbotamento; Dobra/Vinco; Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:2; Ruído/Granulação:2,,,
+wikimedia_0083,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0084,Desbotamento,Desbotamento; Mancha,Desbotamento,Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:1; Desbotamento:2; Mancha:1; Ruído/Granulação:2,,,1
+wikimedia_0085,Desbotamento,Desbotamento; Mancha; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0086,Desbotamento,Desbotamento,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,1
+wikimedia_0087,Descoloração,Descoloração; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,1
+wikimedia_0088,Desbotamento,Desbotamento,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:1,,,0
+wikimedia_0089,Desbotamento,Desbotamento; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0090,Descoloração,Desbotamento; Descoloração; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,1
+wikimedia_0091,Desbotamento,Baixa resolução; Desbotamento,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,1
+wikimedia_0092,Baixa resolução,Baixa resolução; Ruído/Granulação,Descoloração,Desbotamento; Descoloração,Baixa resolução:1; Desbotamento:2; Descoloração:2; Ruído/Granulação:1,Baixa resolução; Ruído/Granulação,Baixa resolução; Ruído/Granulação,0
+wikimedia_0093,Descoloração,Descoloração,Descoloração,Desbotamento; Descoloração,Desbotamento:2; Descoloração:2,,,1
+wikimedia_0094,Desbotamento,Desbotamento; Dobra/Vinco,Descoloração,Desbotamento; Descoloração,Baixa resolução:1; Desbotamento:2; Descoloração:2; Ruído/Granulação:1,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0095,Dobra/Vinco,Desbotamento; Dobra/Vinco; Mancha,Mancha,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:2; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0096,Desbotamento,Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0097,Descoloração,Descoloração; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:1,,,1
+wikimedia_0099,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,1
+wikimedia_0100,Desbotamento,Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0101,Desbotamento,Desbotamento; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:1,Ruído/Granulação,Ruído/Granulação,0
+wikimedia_0102,Descoloração,Descoloração; Mancha,Descoloração,Desbotamento; Descoloração; Mancha,Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:1,,,1
+wikimedia_0103,Múltiplos danos,Desbotamento; Mancha,Descoloração,Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:1; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,
+wikimedia_0104,Desbotamento,Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,1
+wikimedia_0105,Desbotamento,Desbotamento,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0106,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0107,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,1
+wikimedia_0108,Ruído/Granulação,Desbotamento; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0109,Mancha,Baixa resolução; Mancha,Descoloração,Desbotamento; Descoloração,Desbotamento:2; Descoloração:2,Baixa resolução; Mancha,Baixa resolução; Mancha,0
+wikimedia_0110,Descoloração,Descoloração; Mancha,Descoloração,Desbotamento; Descoloração,Baixa resolução:1; Desbotamento:2; Descoloração:2; Ruído/Granulação:1,Mancha,Mancha,1
+wikimedia_0111,Descoloração,Descoloração,Descoloração,Desbotamento; Descoloração,Baixa resolução:1; Desbotamento:2; Descoloração:2; Ruído/Granulação:1,,,1
+wikimedia_0112,Baixa resolução,Baixa resolução,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0113,Descoloração,Descoloração; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,1
+wikimedia_0114,Mancha,Mancha,Desbotamento,Desbotamento; Dobra/Vinco; Mancha; Ruído/Granulação,Desbotamento:2; Descoloração:1; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0115,Desbotamento,Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0116,Baixa resolução,Baixa resolução; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0117,Descoloração,Descoloração,Descoloração,Desbotamento; Descoloração; Ruído/Granulação,Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,1
+wikimedia_0118,Mancha,Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0119,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:1,,,1
+wikimedia_0120,Desbotamento,Desbotamento; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0121,Desbotamento,Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0122,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,1
+wikimedia_0123,Mancha,Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0124,Desbotamento,Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0125,Descoloração,Descoloração,Desbotamento,Baixa resolução; Desbotamento,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:1,Descoloração,,0
+wikimedia_0126,Desbotamento,Desbotamento; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,1
+wikimedia_0127,Dobra/Vinco,Dobra/Vinco,Desbotamento,Desbotamento; Ruído/Granulação,Desbotamento:2; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0128,Mancha,Baixa resolução; Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0129,Baixa resolução,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0130,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0131,Desbotamento,Baixa resolução; Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0132,Descoloração,Descoloração; Mancha,Desbotamento,Desbotamento,Desbotamento:2; Ruído/Granulação:1,Descoloração; Mancha,Mancha,0
+wikimedia_0133,Descoloração,Descoloração; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,1
+wikimedia_0134,Mancha,Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0135,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0137,Mancha,Mancha,Desbotamento,Desbotamento; Ruído/Granulação,Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0138,Desbotamento,Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:1; Ruído/Granulação:2,,,1
+wikimedia_0139,Desbotamento,Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0140,Descoloração,Descoloração,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Descoloração,,0
+wikimedia_0141,Baixa resolução,Baixa resolução; Desbotamento; Mancha,Ruído/Granulação,Mancha; Ruído/Granulação,Mancha:1; Ruído/Granulação:2,Baixa resolução; Desbotamento,Baixa resolução; Tonal (desbotamento+descoloração),0
+wikimedia_0142,Múltiplos danos,Baixa resolução; Mancha; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,
+wikimedia_0143,Mancha,Baixa resolução; Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0144,Mancha,Baixa resolução; Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0145,Mancha,Baixa resolução; Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0146,Múltiplos danos,Baixa resolução; Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:1; Ruído/Granulação:2,,,
+wikimedia_0147,Mancha,Mancha,Mancha,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:2; Ruído/Granulação:2,,,1
+wikimedia_0148,Mancha,Mancha,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0149,Baixa resolução,Baixa resolução,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0150,Baixa resolução,Baixa resolução,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0151,Múltiplos danos,Baixa resolução; Desbotamento; Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2; Ruído/Granulação:2,,,
+wikimedia_0152,Múltiplos danos,Baixa resolução; Desbotamento; Mancha,Mancha,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:2; Ruído/Granulação:2,,,
+wikimedia_0153,Múltiplos danos,Baixa resolução; Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:1; Ruído/Granulação:2,,,
+wikimedia_0154,Múltiplos danos,Baixa resolução; Desbotamento; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,
+wikimedia_0155,Baixa resolução,Baixa resolução; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0156,Baixa resolução,Baixa resolução; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0157,Desbotamento,Desbotamento,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,1
+wikimedia_0158,Descoloração,Descoloração; Dobra/Vinco,Baixa resolução,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:3; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0159,Desbotamento,Desbotamento; Mancha,Desbotamento,Desbotamento; Mancha,Baixa resolução:1; Desbotamento:2; Descoloração:1; Mancha:1; Ruído/Granulação:1,,,1
+wikimedia_0160,Baixa resolução,Baixa resolução; Desbotamento; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0161,Mancha,Mancha,Mancha,Descoloração; Mancha,Descoloração:2; Mancha:2,,,1
+wikimedia_0162,Mancha,Mancha,Mancha,Descoloração; Mancha,Descoloração:2; Mancha:2,,,1
+wikimedia_0163,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:3; Mancha:2; Ruído/Granulação:2,,,1
+wikimedia_0164,Desbotamento,Desbotamento,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0165,Ruído/Granulação,Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Ruído/Granulação:2,,,0
+wikimedia_0166,Ruído/Granulação,Ruído/Granulação,,,,Ruído/Granulação,Ruído/Granulação,0
+wikimedia_0167,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0168,Dobra/Vinco,Dobra/Vinco,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0169,Dobra/Vinco,Dobra/Vinco,Desbotamento,Desbotamento; Dobra/Vinco,Desbotamento:2; Dobra/Vinco:1,,,0
+wikimedia_0170,Dobra/Vinco,Dobra/Vinco,Desbotamento,Desbotamento; Ruído/Granulação,Desbotamento:2; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0171,Dobra/Vinco,Dobra/Vinco,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Rasgo:2; Ruído/Granulação:2,,,0
+wikimedia_0172,Dobra/Vinco,Dobra/Vinco,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Rasgo:2; Ruído/Granulação:2,,,0
+wikimedia_0173,Ruído/Granulação,Baixa resolução; Desbotamento; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0174,Dobra/Vinco,Dobra/Vinco,Dobra/Vinco,Baixa resolução; Desbotamento; Dobra/Vinco; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Dobra/Vinco:2; Ruído/Granulação:2,,,1
+wikimedia_0175,Dobra/Vinco,Descoloração; Dobra/Vinco; Mancha,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Rasgo:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0176,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Dobra/Vinco; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Dobra/Vinco:1; Ruído/Granulação:2,,,0
+wikimedia_0177,Ruído/Granulação,Desbotamento; Ruído/Granulação,Descoloração,Desbotamento; Descoloração; Ruído/Granulação,Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0178,Ruído/Granulação,Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0179,Dobra/Vinco,Dobra/Vinco,Dobra/Vinco,Desbotamento; Descoloração; Dobra/Vinco; Ruído/Granulação,Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Ruído/Granulação:2,,,1
+wikimedia_0180,Dobra/Vinco,Desbotamento; Dobra/Vinco,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Rasgo:2; Ruído/Granulação:2,,,0
+wikimedia_0181,Ruído/Granulação,Ruído/Granulação,Dobra/Vinco,Desbotamento; Descoloração; Dobra/Vinco; Ruído/Granulação,Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Ruído/Granulação:2,,,0
+wikimedia_0182,Ruído/Granulação,Ruído/Granulação,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Rasgo:2; Ruído/Granulação:2,,,0
+wikimedia_0183,Dobra/Vinco,Dobra/Vinco,Desbotamento,Baixa resolução; Desbotamento; Dobra/Vinco; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Dobra/Vinco:1; Ruído/Granulação:2,,,0
+wikimedia_0184,Dobra/Vinco,Dobra/Vinco,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:2; Rasgo:2; Ruído/Granulação:2,,,0
+wikimedia_0185,Rasgo,Rasgo,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Mancha:2; Rasgo:2; Ruído/Granulação:2,,,1
+wikimedia_0186,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0187,Dobra/Vinco,Dobra/Vinco; Mancha,Rasgo,Mancha; Rasgo; Ruído/Granulação,Mancha:2; Rasgo:3; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0188,Ruído/Granulação,Mancha; Ruído/Granulação,Rasgo,Rasgo; Ruído/Granulação,Rasgo:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0189,Dobra/Vinco,Dobra/Vinco,Rasgo,Desbotamento; Dobra/Vinco; Rasgo; Ruído/Granulação,Desbotamento:2; Dobra/Vinco:2; Rasgo:2; Ruído/Granulação:2,,,0
+wikimedia_0190,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0191,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,0
+wikimedia_0192,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0193,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0194,Dobra/Vinco,Dobra/Vinco,Desbotamento,Baixa resolução; Desbotamento; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0195,Ruído/Granulação,Ruído/Granulação,Desbotamento,Desbotamento; Ruído/Granulação,Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0196,Dobra/Vinco,Dobra/Vinco,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Rasgo:2; Ruído/Granulação:2,,,0
+wikimedia_0197,Dobra/Vinco,Dobra/Vinco,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0198,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0199,Dobra/Vinco,Dobra/Vinco,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0200,Múltiplos danos,Desbotamento; Dobra/Vinco; Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,
+wikimedia_0201,Dobra/Vinco,Dobra/Vinco,Descoloração,Desbotamento; Descoloração; Dobra/Vinco; Mancha,Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:1,,,0
+wikimedia_0202,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,0
+wikimedia_0203,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,0
+wikimedia_0204,Descoloração,Descoloração,Descoloração,Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:1; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,1
+wikimedia_0205,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0206,Desbotamento,Desbotamento,Baixa resolução,Baixa resolução,Baixa resolução:2; Desbotamento:1; Ruído/Granulação:1,Desbotamento,Tonal (desbotamento+descoloração),0
+wikimedia_0207,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,0
+wikimedia_0208,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0209,Dobra/Vinco,Dobra/Vinco,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0210,Baixa resolução,Baixa resolução; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0211,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0212,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0213,Descoloração,Descoloração; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,1
+wikimedia_0214,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0215,Baixa resolução,Baixa resolução; Descoloração,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Descoloração,,0
+wikimedia_0216,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0217,Desbotamento,Desbotamento,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0218,Dobra/Vinco,Dobra/Vinco,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0220,Baixa resolução,Baixa resolução,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2,,,0
+wikimedia_0221,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0222,Baixa resolução,Baixa resolução,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0223,Rasgo,Rasgo,Desbotamento,Desbotamento; Rasgo; Ruído/Granulação,Desbotamento:2; Rasgo:1; Ruído/Granulação:2,,,0
+wikimedia_0224,Desbotamento,Desbotamento,Desbotamento,Desbotamento; Ruído/Granulação,Desbotamento:2; Ruído/Granulação:2,,,1
+wikimedia_0225,Dobra/Vinco,Dobra/Vinco,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0226,Dobra/Vinco,Dobra/Vinco,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Ruído/Granulação:2,,,0
+wikimedia_0227,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,Rasgo,Rasgo,0
+wikimedia_0228,Dobra/Vinco,Dobra/Vinco,Mancha,Baixa resolução; Desbotamento; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Dobra/Vinco:1; Mancha:2; Ruído/Granulação:2,,,0
+wikimedia_0229,Dobra/Vinco,Dobra/Vinco,Desbotamento,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:1; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0230,Dobra/Vinco,Dobra/Vinco,Mancha,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Mancha:2; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0231,Ruído/Granulação,Ruído/Granulação,Descoloração,Desbotamento; Descoloração; Mancha; Ruído/Granulação,Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0232,Dobra/Vinco,Dobra/Vinco,Desbotamento,Desbotamento; Mancha; Ruído/Granulação,Baixa resolução:1; Desbotamento:2; Mancha:1; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0233,Mancha,Mancha,Mancha,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:2; Ruído/Granulação:2,,,1
+wikimedia_0234,Rasgo,Rasgo,Desbotamento,Baixa resolução; Desbotamento; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,Rasgo,Rasgo,0
+wikimedia_0235,Rasgo,Rasgo,Rasgo,Baixa resolução; Desbotamento; Descoloração; Mancha; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Rasgo:2; Ruído/Granulação:2,,,1
+wikimedia_0236,Rasgo,Rasgo,Rasgo,Dobra/Vinco; Rasgo; Ruído/Granulação,Dobra/Vinco:2; Rasgo:2; Ruído/Granulação:2,,,1
+wikimedia_0237,Rasgo,Rasgo,Rasgo,Desbotamento; Rasgo,Desbotamento:2; Rasgo:2; Ruído/Granulação:1,,,1
+wikimedia_0238,Dobra/Vinco,Dobra/Vinco,Desbotamento,Desbotamento; Mancha; Ruído/Granulação,Desbotamento:2; Mancha:1; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0239,Dobra/Vinco,Dobra/Vinco,Desbotamento,Desbotamento; Dobra/Vinco; Mancha; Ruído/Granulação,Desbotamento:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0240,Rasgo,Rasgo,Dobra/Vinco,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Mancha:2; Ruído/Granulação:2,Rasgo,Rasgo,0
+wikimedia_0241,Múltiplos danos,Desbotamento; Mancha; Rasgo,Desbotamento,Desbotamento,Baixa resolução:1; Desbotamento:2; Descoloração:1; Ruído/Granulação:1,Mancha; Rasgo,Mancha; Rasgo,
+wikimedia_0242,Dobra/Vinco,Dobra/Vinco,Dobra/Vinco,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Mancha:2; Ruído/Granulação:2,,,1
+wikimedia_0243,Ruído/Granulação,Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0244,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0245,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,0
+wikimedia_0246,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,0
+wikimedia_0247,Dobra/Vinco,Dobra/Vinco,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0248,Ruído/Granulação,Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0249,Baixa resolução,Baixa resolução; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0250,Baixa resolução,Baixa resolução,Desbotamento,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:3; Descoloração:2,,,0
+wikimedia_0251,Ruído/Granulação,Mancha; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0252,Mancha,Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0253,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Ruído/Granulação:2,,,1
+wikimedia_0254,Baixa resolução,Baixa resolução; Ruído/Granulação,Descoloração,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0255,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0256,Baixa resolução,Baixa resolução; Mancha,Desbotamento,Baixa resolução; Desbotamento,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:1,Mancha,Mancha,0
+wikimedia_0257,Mancha,Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0258,Ruído/Granulação,Mancha; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0259,Ruído/Granulação,Baixa resolução; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Descoloração; Ruído/Granulação,Baixa resolução:2; Desbotamento:3; Descoloração:2; Ruído/Granulação:2,,,0
+wikimedia_0260,Rasgo,Descoloração; Mancha; Rasgo,Dobra/Vinco,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Mancha:2; Ruído/Granulação:2,Rasgo,Rasgo,0
+wikimedia_0261,Múltiplos danos,Baixa resolução; Desbotamento; Mancha; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,
+wikimedia_0262,Dobra/Vinco,Dobra/Vinco,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,Dobra/Vinco,Dobra/Vinco,0
+wikimedia_0263,Ruído/Granulação,Baixa resolução; Desbotamento; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,0
+wikimedia_0264,Rasgo,Rasgo,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Rasgo,Rasgo,0
+wikimedia_0265,Múltiplos danos,Baixa resolução; Descoloração; Dobra/Vinco; Rasgo,Dobra/Vinco,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Mancha:1; Ruído/Granulação:2,Rasgo,Rasgo,
+wikimedia_0266,Rasgo,Dobra/Vinco; Rasgo,Desbotamento,Baixa resolução; Desbotamento; Dobra/Vinco; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Dobra/Vinco:1; Ruído/Granulação:2,Rasgo,Rasgo,0
+wikimedia_0267,Múltiplos danos,Baixa resolução; Ruído/Granulação,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,,,
+wikimedia_0268,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0269,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,,,1
+wikimedia_0270,Múltiplos danos,,Mancha,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:2; Ruído/Granulação:2,,,
+wikimedia_0271,Mancha,Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,0
+wikimedia_0272,Descoloração,Baixa resolução; Descoloração; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,,,1
+wikimedia_0273,Múltiplos danos,Baixa resolução; Dobra/Vinco; Mancha,Descoloração,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:2,,,
+wikimedia_0274,Desbotamento,Desbotamento,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:3; Descoloração:3; Mancha:2; Ruído/Granulação:2,,,0
+wikimedia_0275,Mancha,Mancha,Baixa resolução,Baixa resolução,Baixa resolução:2,Mancha,Mancha,0
+wikimedia_0276,Rasgo,Rasgo,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Rasgo,Rasgo,0
+wikimedia_0277,Múltiplos danos,Baixa resolução; Descoloração; Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Descoloração; Mancha,Mancha,
+wikimedia_0278,Rasgo,Mancha; Rasgo,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Mancha; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Rasgo:2; Ruído/Granulação:2,,,1
+wikimedia_0279,Rasgo,Rasgo,Rasgo,Baixa resolução; Desbotamento; Dobra/Vinco; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Dobra/Vinco:2; Rasgo:3; Ruído/Granulação:2,,,1
+wikimedia_0280,Rasgo,Mancha; Rasgo,Dobra/Vinco,Baixa resolução; Desbotamento; Dobra/Vinco; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Dobra/Vinco:2; Mancha:1; Ruído/Granulação:2,Rasgo,Rasgo,0
+wikimedia_0281,Rasgo,Rasgo,Rasgo,Baixa resolução; Desbotamento; Dobra/Vinco; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Dobra/Vinco:1; Rasgo:2; Ruído/Granulação:2,,,1
+wikimedia_0282,Rasgo,Rasgo,Rasgo,Baixa resolução; Desbotamento; Dobra/Vinco; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Dobra/Vinco:1; Rasgo:2; Ruído/Granulação:2,,,1
+wikimedia_0283,Rasgo,Rasgo,Rasgo,Baixa resolução; Desbotamento; Descoloração; Dobra/Vinco; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Dobra/Vinco:2; Rasgo:2; Ruído/Granulação:2,,,1
+wikimedia_0284,Rasgo,Rasgo,Descoloração,Baixa resolução; Desbotamento; Descoloração; Mancha; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Mancha:1; Ruído/Granulação:2,Rasgo,Rasgo,0
+wikimedia_0285,Rasgo,Desbotamento; Rasgo,Rasgo,Baixa resolução; Desbotamento; Descoloração; Rasgo; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:2; Rasgo:2; Ruído/Granulação:2,,,1
+wikimedia_0286,Baixa resolução,Baixa resolução,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Descoloração:1; Ruído/Granulação:2,,,0
+wikimedia_0287,Mancha,Mancha,Desbotamento,Baixa resolução; Desbotamento; Ruído/Granulação,Baixa resolução:2; Desbotamento:2; Ruído/Granulação:2,Mancha,Mancha,0
+wikimedia_0288,Descoloração,Descoloração,Descoloração,Desbotamento; Descoloração; Dobra/Vinco; Mancha,Desbotamento:2; Descoloração:2; Dobra/Vinco:1; Mancha:1; Ruído/Granulação:1,,,1
+wikimedia_0289,Descoloração,Descoloração,Desbotamento,Desbotamento,Desbotamento:2; Descoloração:1; Ruído/Granulação:1,Descoloração,,0
+wikimedia_0290,Rasgo,Rasgo,Rasgo,Desbotamento; Rasgo,Baixa resolução:1; Desbotamento:2; Rasgo:2,,,1
+wikimedia_0291,Descoloração,Descoloração,Descoloração,Baixa resolução; Desbotamento; Descoloração,Baixa resolução:2; Desbotamento:2; Descoloração:2; Ruído/Granulação:1,,,1

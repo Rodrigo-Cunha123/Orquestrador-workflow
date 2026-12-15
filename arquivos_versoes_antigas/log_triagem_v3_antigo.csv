@@ -1,0 +1,157 @@
+﻿data_hora,arquivo,versao_prompt,modelo,largura_orig,altura_orig,contem_rostos_visiveis,imagem_preto_e_branco,dano_predominante,danos_encontrados,avisos_validacao,prompt_tokens,completion_tokens,resposta_bruta
+2026-10-30 09:11:37,kaggle_rosto_0001.jpg,v3.1_operacional,gpt-4o-mini,198,300,True,False,Desbotamento,"[{""categoria"": ""Desbotamento"", ""evidencia_curta"": ""A imagem apresenta tons claros e pouco contraste."", ""severidade"": 2}, {""categoria"": ""Baixa resolução"", ""evidencia_curta"": ""A imagem possui baixa nitidez e detalhes suavizados."", ""severidade"": 2}, {""categoria"": ""Ruído/Granulação"", ""evidencia_curta"": ""Há grão fotográfico visível na imagem."", ""severidade"": 1}]",,9258,203,"{
+    ""contem_rostos_visiveis"": true,
+ ####   ""imagem_preto_e_branco"": false,
+    ""danos_encontrados"": [
+        {
+            ""categoria"": ""Desbotamento"",
+            ""evidencia_curta"": ""A imagem apresenta tons claros e pouco contraste."",
+            ""severidade"": 2
+        },
+        {
+            ""categoria"": ""Baixa resolução"",
+            ""evidencia_curta"": ""A imagem possui baixa nitidez e detalhes suavizados."",
+            ""severidade"": 2
+        },
+        {
+            ""categoria"": ""Ruído/Granulação"",
+            ""evidencia_curta"": ""Há grão fotográfico visível na imagem."",
+            ""severidade"": 1
+        }
+    ],
+    ""justificativa_curta"": ""O desbotamento afeta a visibilidade geral da imagem, sendo o dano mais significativo."",
+    ""dano_predominante"": ""Desbotamento""
+}"
+2026-10-30 09:11:54,kaggle_rosto_0011.jpg,v3.1_operacional,gpt-4o-mini,800,710,True,True,Mancha,"[{""categoria"": ""Mancha"", ""evidencia_curta"": ""Existem manchas visíveis em várias áreas da imagem."", ""severidade"": 2}, {""categoria"": ""Dobra/Vinco"", ""evidencia_curta"": ""Há várias dobras visíveis na fotografia."", ""severidade"": 2}, {""categoria"": ""Descoloração"", ""evidencia_curta"": ""A imagem apresenta um tom amarelado em várias partes."", ""severidade"": 2}, {""categoria"": ""Baixa resolução"", ""evidencia_curta"": ""A imagem apresenta falta de nitidez em detalhes finos."", ""severidade"": 2}]",,26259,246,"{
+    ""contem_rostos_visiveis"": true,
+    ""imagem_preto_e_branco"": true,
+    ""danos_encontrados"": [
+        {
+            ""categoria"": ""Mancha"",
+            ""evidencia_curta"": ""Existem manchas visíveis em várias áreas da imagem."",
+            ""severidade"": 2
+        },
+        {
+            ""categoria"": ""Dobra/Vinco"",
+            ""evidencia_curta"": ""Há várias dobras visíveis na fotografia."",
+            ""severidade"": 2
+        },
+        {
+            ""categoria"": ""Descoloração"",
+            ""evidencia_curta"": ""A imagem apresenta um tom amarelado em várias partes."",
+            ""severidade"": 2
+        },
+        {
+            ""categoria"": ""Baixa resolução"",
+            ""evidencia_curta"": ""A imagem apresenta falta de nitidez em detalhes finos."",
+            ""severidade"": 2
+        }
+    ],
+    ""justificativa_curta"": ""O dano predominante é a mancha, que afeta visivelmente várias áreas da imagem."",
+    ""dano_predominante"": ""Mancha""
+}"
+2026-10-30 09:13:27,wikimedia_0046.jpg,v3.1_operacional,gpt-4o-mini,751,458,True,True,Baixa resolução,"[{""categoria"": ""Baixa resolução"", ""evidencia_curta"": ""A imagem apresenta falta de nitidez e detalhes esmaecidos."", ""severidade"": 2}, {""categoria"": ""Ruído/Granulação"", ""evidencia_curta"": ""Grão fotográfico visível em várias áreas da imagem."", ""severidade"": 2}]",,14925,170,"{
+    ""contem_rostos_visiveis"": true,
+    ""imagem_preto_e_branco"": true,
+    ""danos_encontrados"": [
+        {
+            ""categoria"": ""Baixa resolução"",
+            ""evidencia_curta"": ""A imagem apresenta falta de nitidez e detalhes esmaecidos."",
+            ""severidade"": 2
+        },
+        {
+            ""categoria"": ""Ruído/Granulação"",
+            ""evidencia_curta"": ""Grão fotográfico visível em várias áreas da imagem."",
+            ""severidade"": 2
+        }
+    ],
+    ""justificativa_curta"": ""A baixa resolução e o ruído são os danos mais evidentes, ambos com severidade moderada."",
+    ""dano_predominante"": ""Baixa resolução""
+}"
+2026-10-30 09:13:38,wikimedia_0077.jpg,v3.1_operacional,gpt-4o-mini,458,768,True,True,Desbotamento,"[{""categoria"": ""Desbotamento"", ""evidencia_curta"": ""A imagem apresenta tons claros e pouco contraste."", ""severidade"": 2}, {""categoria"": ""Baixa resolução"", ""evidencia_curta"": ""A imagem possui falta de nitidez em detalhes finos."", ""severidade"": 2}]",,14925,159,"{
+    ""contem_rostos_visiveis"": true,
+    ""imagem_preto_e_branco"": true,
+    ""danos_encontrados"": [
+        {
+            ""categoria"": ""Desbotamento"",
+            ""evidencia_curta"": ""A imagem apresenta tons claros e pouco contraste."",
+            ""severidade"": 2
+        },
+        {
+            ""categoria"": ""Baixa resolução"",
+            ""evidencia_curta"": ""A imagem possui falta de nitidez em detalhes finos."",
+            ""severidade"": 2
+        }
+    ],
+    ""justificativa_curta"": ""O desbotamento e a baixa resolução afetam visivelmente a qualidade da imagem."",
+    ""dano_predominante"": ""Desbotamento""
+}"
+2026-10-30 09:13:55,wikimedia_0081.jpg,v3.1_operacional,gpt-4o-mini,502,582,False,True,Descoloração,"[{""categoria"": ""Descoloração"", ""evidencia_curta"": ""A imagem apresenta um tom amarelado uniforme."", ""severidade"": 2}, {""categoria"": ""Baixa resolução"", ""evidencia_curta"": ""A imagem possui falta de nitidez e detalhes esmaecidos."", ""severidade"": 2}]",,14925,165,"{
+    ""contem_rostos_visiveis"": false,
+    ""imagem_preto_e_branco"": true,
+    ""danos_encontrados"": [
+        {
+            ""categoria"": ""Descoloração"",
+            ""evidencia_curta"": ""A imagem apresenta um tom amarelado uniforme."",
+            ""severidade"": 2
+        },
+        {
+            ""categoria"": ""Baixa resolução"",
+            ""evidencia_curta"": ""A imagem possui falta de nitidez e detalhes esmaecidos."",
+            ""severidade"": 2
+        }
+    ],
+    ""justificativa_curta"": ""O dano predominante é a descoloração, que afeta a tonalidade geral da imagem."",
+    ""dano_predominante"": ""Descoloração""
+}"
+2026-10-30 09:15:41,wikimedia_0185.tif,v3.1_operacional,gpt-4o-mini,1540,977,True,True,Rasgo,"[{""categoria"": ""Rasgo"", ""evidencia_curta"": ""Há um rasgo visível na parte superior direita da imagem."", ""severidade"": 3}, {""categoria"": ""Mancha"", ""evidencia_curta"": ""Existem manchas escuras localizadas em várias partes da imagem."", ""severidade"": 2}, {""categoria"": ""Desbotamento"", ""evidencia_curta"": ""A imagem apresenta áreas com contraste reduzido e detalhes esmaecidos."", ""severidade"": 2}, {""categoria"": ""Ruído/Granulação"", ""evidencia_curta"": ""A imagem apresenta granulação visível em várias áreas."", ""severidade"": 2}]",,37594,252,"{
+    ""contem_rostos_visiveis"": true,
+    ""imagem_preto_e_branco"": true,
+    ""danos_encontrados"": [
+        {
+            ""categoria"": ""Rasgo"",
+            ""evidencia_curta"": ""Há um rasgo visível na parte superior direita da imagem."",
+            ""severidade"": 3
+        },
+        {
+            ""categoria"": ""Mancha"",
+            ""evidencia_curta"": ""Existem manchas escuras localizadas em várias partes da imagem."",
+            ""severidade"": 2
+        },
+        {
+            ""categoria"": ""Desbotamento"",
+            ""evidencia_curta"": ""A imagem apresenta áreas com contraste reduzido e detalhes esmaecidos."",
+            ""severidade"": 2
+        },
+        {
+            ""categoria"": ""Ruído/Granulação"",
+            ""evidencia_curta"": ""A imagem apresenta granulação visível em várias áreas."",
+            ""severidade"": 2
+        }
+    ],
+    ""justificativa_curta"": ""O rasgo é o dano mais severo, ocultando informações relevantes."",
+    ""dano_predominante"": ""Rasgo""
+}"
+2026-10-30 09:15:57,wikimedia_0186.tif,v3.1_operacional,gpt-4o-mini,5566,3831,False,True,Desbotamento,"[{""categoria"": ""Desbotamento"", ""evidencia_curta"": ""A imagem apresenta tons claros e pouco contraste."", ""severidade"": 2}, {""categoria"": ""Baixa resolução"", ""evidencia_curta"": ""A imagem carece de nitidez em detalhes finos."", ""severidade"": 2}, {""categoria"": ""Ruído/Granulação"", ""evidencia_curta"": ""A imagem apresenta granulação visível."", ""severidade"": 2}]",,37595,210,"{
+    ""contem_rostos_visiveis"": false,
+    ""imagem_preto_e_branco"": true,
+    ""danos_encontrados"": [
+        {
+            ""categoria"": ""Desbotamento"",
+            ""evidencia_curta"": ""A imagem apresenta tons claros e pouco contraste."",
+            ""severidade"": 2
+        },
+        {
+            ""categoria"": ""Baixa resolução"",
+            ""evidencia_curta"": ""A imagem carece de nitidez em detalhes finos."",
+            ""severidade"": 2
+        },
+        {
+            ""categoria"": ""Ruído/Granulação"",
+            ""evidencia_curta"": ""A imagem apresenta granulação visível."",
+            ""severidade"": 2
+        }
+    ],
+    ""justificativa_curta"": ""O desbotamento, baixa resolução e ruído têm severidade moderada, mas o desbotamento afeta a maior área."",
+    ""dano_predominante"": ""Desbotamento""
+}"

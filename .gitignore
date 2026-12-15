@@ -1,0 +1,13 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+venv/
+.env
+venv/
+.venv/
+__pycache__/
+dataset/
+entradas_padronizadas/
+output_restauracao/
+previas/
+dataset - teste
+output_restauracao_teste
+output_restauracao_v3

@@ -1,0 +1,924 @@
+﻿data_hora,arquivo,versao_prompt,tentativa,tipo_erro,mensagem,trecho_resposta
+2026-11-11 12:35:24,brasiliana_0039.jpg,v4.0_checklist__gpt-4o-mini__inteira,1,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""false"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"""
+2026-11-11 12:35:44,brasiliana_0066.jpg,v4.0_checklist__gpt-4o-mini__inteira,1,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:35:51,brasiliana_0066.jpg,v4.0_checklist__gpt-4o-mini__inteira,2,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:36:07,brasiliana_0066.jpg,v4.0_checklist__gpt-4o-mini__inteira,3,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:36:18,brasiliana_0066.jpg,v4.0_checklist__gpt-4o-mini__inteira,4,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:36:25,brasiliana_0066.jpg,v4.0_checklist__gpt-4o-mini__inteira,5,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:36:32,brasiliana_0066.jpg,v4.0_checklist__gpt-4o-mini__inteira,6,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:36:38,kaggle_rosto_0008.jpg,v4.0_checklist__gpt-4o-mini__inteira,1,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:37:05,kaggle_rosto_0132.jpg,v4.0_checklist__gpt-4o-mini__inteira,1,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:37:13,kaggle_rosto_0132.jpg,v4.0_checklist__gpt-4o-mini__inteira,2,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:37:23,kaggle_rosto_0132.jpg,v4.0_checklist__gpt-4o-mini__inteira,3,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:37:32,kaggle_rosto_0132.jpg,v4.0_checklist__gpt-4o-mini__inteira,4,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:37:39,kaggle_rosto_0132.jpg,v4.0_checklist__gpt-4o-mini__inteira,5,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:37:45,kaggle_rosto_0132.jpg,v4.0_checklist__gpt-4o-mini__inteira,6,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:38:01,wikimedia_0171.tif,v4.0_checklist__gpt-4o-mini__inteira,1,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte inferior da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+  "
+2026-11-11 12:38:10,wikimedia_0171.tif,v4.0_checklist__gpt-4o-mini__inteira,2,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte inferior da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+  "
+2026-11-11 12:38:17,wikimedia_0171.tif,v4.0_checklist__gpt-4o-mini__inteira,3,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte inferior da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+  "
+2026-11-11 12:38:26,wikimedia_0171.tif,v4.0_checklist__gpt-4o-mini__inteira,4,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte inferior da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+  "
+2026-11-11 12:38:34,wikimedia_0171.tif,v4.0_checklist__gpt-4o-mini__inteira,5,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte inferior da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+  "
+2026-11-11 12:38:41,wikimedia_0171.tif,v4.0_checklist__gpt-4o-mini__inteira,6,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte inferior da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+  "
+2026-11-11 12:38:50,wikimedia_0223.jpg,v4.0_checklist__gpt-4o-mini__inteira,1,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível no teto da varanda."",
+      ""severidade"": 1
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evi"
+2026-11-11 12:38:58,wikimedia_0223.jpg,v4.0_checklist__gpt-4o-mini__inteira,2,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível no teto da varanda."",
+      ""severidade"": 1
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evi"
+2026-11-11 12:39:04,wikimedia_0223.jpg,v4.0_checklist__gpt-4o-mini__inteira,3,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível no teto da varanda."",
+      ""severidade"": 1
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evi"
+2026-11-11 12:39:11,wikimedia_0223.jpg,v4.0_checklist__gpt-4o-mini__inteira,4,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há uma dobra visível no"
+2026-11-11 12:39:20,wikimedia_0223.jpg,v4.0_checklist__gpt-4o-mini__inteira,5,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível no teto da varanda."",
+      ""severidade"": 1
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evi"
+2026-11-11 12:39:27,wikimedia_0223.jpg,v4.0_checklist__gpt-4o-mini__inteira,6,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível no teto da varanda."",
+      ""severidade"": 1
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evi"
+2026-11-11 12:39:35,wikimedia_0228.jpg,v4.0_checklist__gpt-4o-mini__inteira,1,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há uma dobra visível na"
+2026-11-11 12:39:42,wikimedia_0228.jpg,v4.0_checklist__gpt-4o-mini__inteira,2,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:39:50,wikimedia_0228.jpg,v4.0_checklist__gpt-4o-mini__inteira,3,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:39:58,wikimedia_0228.jpg,v4.0_checklist__gpt-4o-mini__inteira,4,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há uma dobra visível na"
+2026-11-11 12:40:05,wikimedia_0228.jpg,v4.0_checklist__gpt-4o-mini__inteira,5,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:40:12,wikimedia_0228.jpg,v4.0_checklist__gpt-4o-mini__inteira,6,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há uma dobra visível na"
+2026-11-11 12:40:29,wikimedia_0230.jpg,v4.0_checklist__gpt-4o-mini__inteira,1,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:40:38,wikimedia_0230.jpg,v4.0_checklist__gpt-4o-mini__inteira,2,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:40:46,wikimedia_0230.jpg,v4.0_checklist__gpt-4o-mini__inteira,3,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:40:52,wikimedia_0230.jpg,v4.0_checklist__gpt-4o-mini__inteira,4,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:41:08,wikimedia_0230.jpg,v4.0_checklist__gpt-4o-mini__inteira,5,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:41:15,wikimedia_0230.jpg,v4.0_checklist__gpt-4o-mini__inteira,6,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:41:23,wikimedia_0234.jpg,v4.0_checklist__gpt-4o-mini__inteira,1,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há uma dobra visível na"
+2026-11-11 12:41:30,wikimedia_0234.jpg,v4.0_checklist__gpt-4o-mini__inteira,2,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:41:38,wikimedia_0234.jpg,v4.0_checklist__gpt-4o-mini__inteira,3,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:41:44,wikimedia_0234.jpg,v4.0_checklist__gpt-4o-mini__inteira,4,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:41:50,wikimedia_0234.jpg,v4.0_checklist__gpt-4o-mini__inteira,5,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:41:58,wikimedia_0234.jpg,v4.0_checklist__gpt-4o-mini__inteira,6,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:42:05,wikimedia_0236.jpg,v4.0_checklist__gpt-4o-mini__inteira,1,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte superior da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+  "
+2026-11-11 12:42:12,wikimedia_0236.jpg,v4.0_checklist__gpt-4o-mini__inteira,2,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte superior da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+  "
+2026-11-11 12:42:19,wikimedia_0236.jpg,v4.0_checklist__gpt-4o-mini__inteira,3,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte superior da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+  "
+2026-11-11 12:42:26,wikimedia_0236.jpg,v4.0_checklist__gpt-4o-mini__inteira,4,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte superior da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+  "
+2026-11-11 12:42:33,wikimedia_0236.jpg,v4.0_checklist__gpt-4o-mini__inteira,5,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte superior da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+  "
+2026-11-11 12:42:40,wikimedia_0236.jpg,v4.0_checklist__gpt-4o-mini__inteira,6,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte superior da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+  "
+2026-11-11 12:42:47,wikimedia_0240.jpg,v4.0_checklist__gpt-4o-mini__inteira,1,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há uma dobra visível na"
+2026-11-11 12:42:54,wikimedia_0240.jpg,v4.0_checklist__gpt-4o-mini__inteira,2,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há uma dobra visível na"
+2026-11-11 12:43:02,wikimedia_0240.jpg,v4.0_checklist__gpt-4o-mini__inteira,3,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há uma dobra visível na"
+2026-11-11 12:43:11,wikimedia_0240.jpg,v4.0_checklist__gpt-4o-mini__inteira,4,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há uma dobra visível na"
+2026-11-11 12:43:19,wikimedia_0240.jpg,v4.0_checklist__gpt-4o-mini__inteira,5,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há uma dobra visível na"
+2026-11-11 12:43:26,wikimedia_0240.jpg,v4.0_checklist__gpt-4o-mini__inteira,6,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há uma dobra visível na"
+2026-11-11 12:43:35,wikimedia_0247.jpg,v4.0_checklist__gpt-4o-mini__inteira,1,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há uma dobra visível na"
+2026-11-11 12:43:43,wikimedia_0247.jpg,v4.0_checklist__gpt-4o-mini__inteira,2,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:43:51,wikimedia_0247.jpg,v4.0_checklist__gpt-4o-mini__inteira,3,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há uma dobra visível na"
+2026-11-11 12:43:59,wikimedia_0247.jpg,v4.0_checklist__gpt-4o-mini__inteira,4,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:44:09,wikimedia_0247.jpg,v4.0_checklist__gpt-4o-mini__inteira,5,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:44:18,wikimedia_0247.jpg,v4.0_checklist__gpt-4o-mini__inteira,6,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:44:31,wikimedia_0264.png,v4.0_checklist__gpt-4o-mini__inteira,1,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:44:42,wikimedia_0264.png,v4.0_checklist__gpt-4o-mini__inteira,2,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:44:57,wikimedia_0264.png,v4.0_checklist__gpt-4o-mini__inteira,3,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:45:10,wikimedia_0264.png,v4.0_checklist__gpt-4o-mini__inteira,4,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:45:20,wikimedia_0264.png,v4.0_checklist__gpt-4o-mini__inteira,5,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:45:30,wikimedia_0264.png,v4.0_checklist__gpt-4o-mini__inteira,6,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"": 0
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+      ""evidencia_curta"": """",
+      ""severidade"":"
+2026-11-11 12:45:46,wikimedia_0285.jpg,v4.0_checklist__gpt-4o-mini__inteira,1,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo na parte superior esquerda da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+"
+2026-11-11 12:45:53,wikimedia_0285.jpg,v4.0_checklist__gpt-4o-mini__inteira,2,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo na parte superior esquerda da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+"
+2026-11-11 12:46:01,wikimedia_0285.jpg,v4.0_checklist__gpt-4o-mini__inteira,3,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte superior esquerda da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": """
+2026-11-11 12:46:08,wikimedia_0285.jpg,v4.0_checklist__gpt-4o-mini__inteira,4,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo na parte superior esquerda da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": ""false"",
+"
+2026-11-11 12:46:14,wikimedia_0285.jpg,v4.0_checklist__gpt-4o-mini__inteira,5,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte superior esquerda da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": """
+2026-11-11 12:46:21,wikimedia_0285.jpg,v4.0_checklist__gpt-4o-mini__inteira,6,ValueError,nenhuma categoria do checklist pôde ser interpretada,"{
+  ""contem_rostos_visiveis"": ""true"",
+  ""imagem_preto_e_branco"": ""true"",
+  ""avaliacao_por_categoria"": {
+    ""Rasgo"": {
+      ""presente"": ""true"",
+      ""evidencia_curta"": ""Há um rasgo visível na parte superior esquerda da imagem."",
+      ""severidade"": 2
+    },
+    ""Dobra/Vinco"": {
+      ""presente"": """

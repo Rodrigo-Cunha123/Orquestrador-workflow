@@ -1,0 +1,76 @@
+data_hora,arquivo,versao_prompt,dano_predominante,danos_encontrados,resposta_bruta
+2026-10-09 19:54:01,wikimedia_0189.tiff,v1.0,Dobra/Vinco,"[{'categoria': 'Dobra/Vinco', 'confianca': 0.9}, {'categoria': 'Desbotamento', 'confianca': 0.7}, {'categoria': 'Ruído/Granulação', 'confianca': 0.6}]","{
+    ""danos_encontrados"": [
+        {""categoria"": ""Dobra/Vinco"", ""confianca"": ##0.9},
+        {""categoria"": ""Desbotamento"", ""confianca"": ##0.7},
+        {""categoria"": ""Ruído/Granulação"", ""confianca"": ##0.6}
+    ],
+    ""dano_predominante"": ""Dobra/Vinco"",
+    ""justificativa_curta"": ""A imagem apresenta uma dobra visível que afeta a composição visual.""
+}"
+2026-10-13 15:58:24,kaggle_rosto_0001.jpg,v1.0,Desbotamento,"[{'categoria': 'Desbotamento', 'confianca': 0.8}, {'categoria': 'Baixa resolução', 'confianca': 0.7}, {'categoria': 'Ruído/Granulação', 'confianca': 0.6}]","{
+    ""danos_encontrados"": [
+        {""categoria"": ""Desbotamento"", ""confianca"": 0.8},
+        {""categoria"": ""Baixa resolução"", ""confianca"": 0.7},
+        {""categoria"": ""Ruído/Granulação"", ""confianca"": 0.6}
+    ],
+    ""dano_predominante"": ""Desbotamento"",
+    ""justificativa_curta"": ""A imagem apresenta sinais de desbotamento, afetando a clareza e a vivacidade das cores.""
+}"
+2026-10-13 16:01:35,kaggle_rosto_0011.jpg,v1.0,Dobra/Vinco,"[{'categoria': 'Dobra/Vinco', 'confianca': 0.8}, {'categoria': 'Mancha', 'confianca': 0.7}, {'categoria': 'Desbotamento', 'confianca': 0.6}, {'categoria': 'Ruído/Granulação', 'confianca': 0.5}]","{
+    ""danos_encontrados"": [
+        {""categoria"": ""Dobra/Vinco"", ""confianca"": 0.8},
+        {""categoria"": ""Mancha"", ""confianca"": 0.7},
+        {""categoria"": ""Desbotamento"", ""confianca"": 0.6},
+        {""categoria"": ""Ruído/Granulação"", ""confianca"": 0.5}
+    ],
+    ""dano_predominante"": ""Dobra/Vinco"",
+    ""justificativa_curta"": ""A imagem apresenta várias dobras visíveis que afetam sua integridade.""
+}"
+2026-10-13 16:03:21,wikimedia_0046.jpg,v1.0,Baixa resolução,"[{'categoria': 'Baixa resolução', 'confianca': 0.8}, {'categoria': 'Ruído/Granulação', 'confianca': 0.7}, {'categoria': 'Desbotamento', 'confianca': 0.6}]","{
+    ""danos_encontrados"": [
+        {""categoria"": ""Baixa resolução"", ""confianca"": 0.8},
+        {""categoria"": ""Ruído/Granulação"", ""confianca"": 0.7},
+        {""categoria"": ""Desbotamento"", ""confianca"": 0.6}
+    ],
+    ""dano_predominante"": ""Baixa resolução"",
+    ""justificativa_curta"": ""A imagem apresenta uma resolução relativamente baixa, o que compromete a clareza dos detalhes.""
+}"
+2026-10-13 16:07:19,wikimedia_0077.jpg,v1.0,Desbotamento,"[{'categoria': 'Desbotamento', 'confianca': 0.8}, {'categoria': 'Baixa resolução', 'confianca': 0.7}, {'categoria': 'Ruído/Granulação', 'confianca': 0.6}]","{
+    ""danos_encontrados"": [
+        {""categoria"": ""Desbotamento"", ""confianca"": 0.8},
+        {""categoria"": ""Baixa resolução"", ""confianca"": 0.7},
+        {""categoria"": ""Ruído/Granulação"", ""confianca"": 0.6}
+    ],
+    ""dano_predominante"": ""Desbotamento"",
+    ""justificativa_curta"": ""A imagem apresenta sinais de desbotamento, evidenciando a perda de contraste e detalhes.""
+}"
+2026-10-13 16:13:06,wikimedia_0081.jpg,v1.0,Desbotamento,"[{'categoria': 'Desbotamento', 'confianca': 0.8}, {'categoria': 'Baixa resolução', 'confianca': 0.7}, {'categoria': 'Ruído/Granulação', 'confianca': 0.6}]","{
+    ""danos_encontrados"": [
+        {""categoria"": ""Desbotamento"", ""confianca"": 0.8},
+        {""categoria"": ""Baixa resolução"", ""confianca"": 0.7},
+        {""categoria"": ""Ruído/Granulação"", ""confianca"": 0.6}
+    ],
+    ""dano_predominante"": ""Desbotamento"",
+    ""justificativa_curta"": ""A imagem apresenta uma tonalidade desbotada, indicando perda de contraste e saturação.""
+}"
+2026-10-13 16:15:46,wikimedia_0185.tif,v1.0,Mancha,"[{'categoria': 'Rasgo', 'confianca': 0.8}, {'categoria': 'Mancha', 'confianca': 0.9}, {'categoria': 'Desbotamento', 'confianca': 0.7}, {'categoria': 'Ruído/Granulação', 'confianca': 0.6}, {'categoria': 'Dobra/Vinco', 'confianca': 0.5}]","{
+    ""danos_encontrados"": [
+        {""categoria"": ""Rasgo"", ""confianca"": 0.8},
+        {""categoria"": ""Mancha"", ""confianca"": 0.9},
+        {""categoria"": ""Desbotamento"", ""confianca"": 0.7},
+        {""categoria"": ""Ruído/Granulação"", ""confianca"": 0.6},
+        {""categoria"": ""Dobra/Vinco"", ""confianca"": 0.5}
+    ],
+    ""dano_predominante"": ""Mancha"",
+    ""justificativa_curta"": ""A imagem apresenta várias manchas visíveis que comprometem a clareza da fotografia.""
+}"
+2026-10-13 16:24:33,wikimedia_0186.tif,v1.0,Desbotamento,"[{'categoria': 'Desbotamento', 'confianca': 0.8}, {'categoria': 'Baixa resolução', 'confianca': 0.7}, {'categoria': 'Ruído/Granulação', 'confianca': 0.6}]","{
+    ""danos_encontrados"": [
+        {""categoria"": ""Desbotamento"", ""confianca"": 0.8},
+        {""categoria"": ""Baixa resolução"", ""confianca"": 0.7},
+        {""categoria"": ""Ruído/Granulação"", ""confianca"": 0.6}
+    ],
+    ""dano_predominante"": ""Desbotamento"",
+    ""justificativa_curta"": ""A imagem apresenta sinais de desbotamento, afetando a clareza e a definição dos detalhes.""
+}"

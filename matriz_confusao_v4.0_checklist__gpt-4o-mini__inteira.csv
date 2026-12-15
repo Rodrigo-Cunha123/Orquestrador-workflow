@@ -1,0 +1,8 @@
+﻿rotulo \ vlm,,Baixa resolução,Desbotamento,Descoloração,Dobra/Vinco,Mancha,Rasgo,Ruído/Granulação
+Baixa resolução,0,0,16,26,0,2,0,1
+Desbotamento,0,1,27,27,0,0,1,0
+Descoloração,0,1,4,31,0,1,0,0
+Dobra/Vinco,0,0,16,12,3,5,9,0
+Mancha,0,2,12,19,0,16,1,0
+Rasgo,0,0,7,16,3,1,12,0
+Ruído/Granulação,1,0,23,14,1,5,2,0

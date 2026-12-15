@@ -1,0 +1,160 @@
+data_hora,arquivo,versao_prompt,largura_orig,altura_orig,contem_rostos_visiveis,dano_predominante,danos_encontrados,prompt_tokens,completion_tokens,resposta_bruta
+2026-10-29 13:59:53,kaggle_rosto_0001.jpg,v3.0_operacional,198,300,True,Desbotamento,"[{""categoria"": ""Desbotamento"", ""severidade"": 2, ""evidencia_curta"": ""A imagem apresenta uma perda global de contraste, resultando em uma aparência 'lavada'.""}, {""categoria"": ""Baixa resolução"", ""severidade"": 2, ""evidencia_curta"": ""A resolução de 198x300 pixels limita a nitidez e os detalhes visuais.""}, {""categoria"": ""Ruído/Granulação"", ""severidade"": 1, ""evidencia_curta"": ""A imagem apresenta artefatos de granulação visíveis, mas não afetam gravemente a visualização.""}]",9163,221,"{
+    ########""contem_rostos_visiveis"": true,
+    ""danos_encontrados"": [
+        {
+            ""categoria"": ""Desbotamento"",
+       #####     ""severidade"": ###2,
+         ######   ""evidencia_curta"": ""A imagem apresenta uma perda global de contraste, resultando em uma aparência 'lavada'.""
+        },
+        {
+            ""categoria"": ""Baixa resolução"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A resolução de 198x300 pixels limita a nitidez e os detalhes visuais.""
+        },
+        {
+            ""categoria"": ""Ruído/Granulação"",
+            ""severidade"": 1,
+            ""evidencia_curta"": ""A imagem apresenta artefatos de granulação visíveis, mas não afetam gravemente a visualização.""
+        }
+    ],
+    ""dano_predominante"": ""Desbotamento"",
+    ""justificativa_curta"": ""O desbotamento afeta a maior área da imagem, comprometendo a percepção visual geral.""
+}"
+2026-10-29 14:09:10,kaggle_rosto_0011.jpg,v3.0_operacional,800,710,True,Dobra/Vinco,"[{""categoria"": ""Dobra/Vinco"", ""severidade"": 2, ""evidencia_curta"": ""Existem várias dobras visíveis que afetam a estrutura da imagem.""}, {""categoria"": ""Mancha"", ""severidade"": 2, ""evidencia_curta"": ""Manchas de descoloração estão presentes em várias áreas da fotografia.""}, {""categoria"": ""Desbotamento"", ""severidade"": 2, ""evidencia_curta"": ""A imagem apresenta perda de contraste e densidade em várias partes.""}, {""categoria"": ""Baixa resolução"", ""severidade"": 2, ""evidencia_curta"": ""A resolução de 800x710 pixels resulta em falta de nitidez em detalhes finos.""}, {""categoria"": ""Ruído/Granulação"", ""severidade"": 2, ""evidencia_curta"": ""A imagem apresenta artefatos de granulação visíveis em várias áreas.""}]",26164,302,"{
+    ""contem_rostos_visiveis"": true,
+    ""danos_encontrados"": [
+        {
+            ""categoria"": ""Dobra/Vinco"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""Existem várias dobras visíveis que afetam a estrutura da imagem.""
+        },
+        {
+            ""categoria"": ""Mancha"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""Manchas de descoloração estão presentes em várias áreas da fotografia.""
+        },
+        {
+            ""categoria"": ""Desbotamento"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A imagem apresenta perda de contraste e densidade em várias partes.""
+        },
+        {
+            ""categoria"": ""Baixa resolução"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A resolução de 800x710 pixels resulta em falta de nitidez em detalhes finos.""
+        },
+        {
+            ""categoria"": ""Ruído/Granulação"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A imagem apresenta artefatos de granulação visíveis em várias áreas.""
+        }
+    ],
+    ""dano_predominante"": ""Dobra/Vinco"",
+    ""justificativa_curta"": ""A severidade das dobras é moderada e afeta uma área significativa da fotografia.""
+}"
+2026-10-29 14:14:05,wikimedia_0046.jpg,v3.0_operacional,751,458,True,Baixa resolução,"[{""categoria"": ""Baixa resolução"", ""severidade"": 2, ""evidencia_curta"": ""A imagem apresenta falta de nitidez, dificultando a visualização de detalhes finos.""}, {""categoria"": ""Ruído/Granulação"", ""severidade"": 2, ""evidencia_curta"": ""A presença de artefatos de granulação é visível, afetando a clareza da imagem.""}]",14830,175,"{
+    ""contem_rostos_visiveis"": true,
+    ""danos_encontrados"": [
+        {
+            ""categoria"": ""Baixa resolução"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A imagem apresenta falta de nitidez, dificultando a visualização de detalhes finos.""
+        },
+        {
+            ""categoria"": ""Ruído/Granulação"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A presença de artefatos de granulação é visível, afetando a clareza da imagem.""
+        }
+    ],
+    ""dano_predominante"": ""Baixa resolução"",
+    ""justificativa_curta"": ""A baixa resolução afeta a nitidez geral da imagem, impactando mais a visualização do que o ruído.""
+}"
+2026-10-29 14:15:23,wikimedia_0077.jpg,v3.0_operacional,458,768,True,Desbotamento,"[{""categoria"": ""Desbotamento"", ""severidade"": 2, ""evidencia_curta"": ""A imagem apresenta uma perda de contraste e densidade, resultando em uma aparência 'lavada'.""}, {""categoria"": ""Baixa resolução"", ""severidade"": 2, ""evidencia_curta"": ""A resolução de 458x768 pixels limita a nitidez e a definição dos detalhes.""}]",14830,173,"{
+    ""contem_rostos_visiveis"": true,
+    ""danos_encontrados"": [
+        {
+            ""categoria"": ""Desbotamento"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A imagem apresenta uma perda de contraste e densidade, resultando em uma aparência 'lavada'.""
+        },
+        {
+            ""categoria"": ""Baixa resolução"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A resolução de 458x768 pixels limita a nitidez e a definição dos detalhes.""
+        }
+    ],
+    ""dano_predominante"": ""Desbotamento"",
+    ""justificativa_curta"": ""O desbotamento afeta visivelmente a qualidade da imagem, enquanto a baixa resolução é uma limitação estrutural.""
+}"
+2026-10-29 14:16:13,wikimedia_0081.jpg,v3.0_operacional,502,582,False,Descoloração,"[{""categoria"": ""Descoloração"", ""severidade"": 2, ""evidencia_curta"": ""A imagem apresenta uma tonalidade amarelada, indicando alteração química.""}, {""categoria"": ""Baixa resolução"", ""severidade"": 2, ""evidencia_curta"": ""A resolução de 502x582 pixels resulta em falta de nitidez em detalhes finos.""}, {""categoria"": ""Ruído/Granulação"", ""severidade"": 1, ""evidencia_curta"": ""A imagem apresenta artefatos de granulação visíveis em algumas áreas.""}]",14830,216,"{
+    ""contem_rostos_visiveis"": false,
+    ""danos_encontrados"": [
+        {
+            ""categoria"": ""Descoloração"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A imagem apresenta uma tonalidade amarelada, indicando alteração química.""
+        },
+        {
+            ""categoria"": ""Baixa resolução"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A resolução de 502x582 pixels resulta em falta de nitidez em detalhes finos.""
+        },
+        {
+            ""categoria"": ""Ruído/Granulação"",
+            ""severidade"": 1,
+            ""evidencia_curta"": ""A imagem apresenta artefatos de granulação visíveis em algumas áreas.""
+        }
+    ],
+    ""dano_predominante"": ""Descoloração"",
+    ""justificativa_curta"": ""A descoloração afeta a tonalidade geral da imagem, impactando mais a percepção visual do que os outros danos.""
+}"
+2026-10-29 14:20:37,wikimedia_0185.tif,v3.0_operacional,1540,977,True,Rasgo,"[{""categoria"": ""Rasgo"", ""severidade"": 3, ""evidencia_curta"": ""Há um rasgo significativo na parte superior da imagem, comprometendo a estrutura do papel.""}, {""categoria"": ""Mancha"", ""severidade"": 2, ""evidencia_curta"": ""Existem manchas escuras e descolorações visíveis em várias áreas da fotografia.""}, {""categoria"": ""Desbotamento"", ""severidade"": 2, ""evidencia_curta"": ""A imagem apresenta perda de contraste, resultando em uma aparência 'lavada'.""}, {""categoria"": ""Baixa resolução"", ""severidade"": 2, ""evidencia_curta"": ""A resolução da imagem é insuficiente para detalhes finos, afetando a clareza geral.""}, {""categoria"": ""Ruído/Granulação"", ""severidade"": 2, ""evidencia_curta"": ""A imagem apresenta granulação visível, especialmente nas áreas mais escuras.""}]",37499,316,"{
+    ""contem_rostos_visiveis"": true,
+    ""danos_encontrados"": [
+        {
+            ""categoria"": ""Rasgo"",
+            ""severidade"": 3,
+            ""evidencia_curta"": ""Há um rasgo significativo na parte superior da imagem, comprometendo a estrutura do papel.""
+        },
+        {
+            ""categoria"": ""Mancha"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""Existem manchas escuras e descolorações visíveis em várias áreas da fotografia.""
+        },
+        {
+            ""categoria"": ""Desbotamento"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A imagem apresenta perda de contraste, resultando em uma aparência 'lavada'.""
+        },
+        {
+            ""categoria"": ""Baixa resolução"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A resolução da imagem é insuficiente para detalhes finos, afetando a clareza geral.""
+        },
+        {
+            ""categoria"": ""Ruído/Granulação"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A imagem apresenta granulação visível, especialmente nas áreas mais escuras.""
+        }
+    ],
+    ""dano_predominante"": ""Rasgo"",
+    ""justificativa_curta"": ""O rasgo é o dano mais severo, comprometendo a integridade estrutural e a informação visual da imagem.""
+}"
+2026-10-29 14:25:20,wikimedia_0186.tif,v3.0_operacional,5566,3831,False,Desbotamento,"[{""categoria"": ""Desbotamento"", ""severidade"": 2, ""evidencia_curta"": ""A imagem apresenta uma perda global de contraste, resultando em uma aparência 'lavada'.""}, {""categoria"": ""Ruído/Granulação"", ""severidade"": 2, ""evidencia_curta"": ""A presença de artefatos pontuais visíveis de granulação compromete a clareza da imagem.""}]",37500,175,"{
+    ""contem_rostos_visiveis"": false,
+    ""danos_encontrados"": [
+        {
+            ""categoria"": ""Desbotamento"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A imagem apresenta uma perda global de contraste, resultando em uma aparência 'lavada'.""
+        },
+        {
+            ""categoria"": ""Ruído/Granulação"",
+            ""severidade"": 2,
+            ""evidencia_curta"": ""A presença de artefatos pontuais visíveis de granulação compromete a clareza da imagem.""
+        }
+    ],
+    ""dano_predominante"": ""Desbotamento"",
+    ""justificativa_curta"": ""O desbotamento afeta a maior área da imagem, resultando em uma perda significativa de detalhes visuais.""
+}"

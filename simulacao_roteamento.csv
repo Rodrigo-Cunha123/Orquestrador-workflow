@@ -1,0 +1,353 @@
+﻿arquivo,plano,motivos,danos_sem_ferramenta,custo_estimado_usd
+brasiliana_0001.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0002.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0003.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+brasiliana_0004.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0032
+brasiliana_0005.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0124
+brasiliana_0006.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0007.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0008.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0032
+brasiliana_0009.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0010.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0011.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0012.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0013.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0014.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0015.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0012
+brasiliana_0016.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+brasiliana_0017.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0018.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0019.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0020.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração""], ""textura"": [""Baixa resolução""]}",,0.0124
+brasiliana_0021.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0022.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0023.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0025.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0026.jpg,estrutura[bopbtl] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0027.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0012
+brasiliana_0028.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0029.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0012
+brasiliana_0030.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+brasiliana_0031.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0032.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0033.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0034.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0035.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0036.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0037.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0038.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0039.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+brasiliana_0040.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0041.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0042.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0043.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0044.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+brasiliana_0045.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0046.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0047.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0048.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+brasiliana_0049.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0050.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+brasiliana_0051.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0052.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0053.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0054.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0055.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0012
+brasiliana_0056.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0057.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0058.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0059.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0060.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0061.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0062.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+brasiliana_0063.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0064.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0065.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0066.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+brasiliana_0067.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0068.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0069.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+brasiliana_0071.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0072.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0073.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0074.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0075.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0076.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0077.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0078.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0079.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0080.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0081.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+brasiliana_0082.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0083.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0084.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0085.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0086.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0087.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0088.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+brasiliana_0089.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0090.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0091.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+brasiliana_0092.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0093.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0012
+brasiliana_0094.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0095.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+brasiliana_0096.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+brasiliana_0097.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0098.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Rasgo"", ""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0099.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0100.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+brasiliana_0101.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0038.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0039.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0040.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0041.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0042.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0043.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0044.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0045.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0046.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0047.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0048.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0049.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0050.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0051.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0052.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0053.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0054.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0055.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0056.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0057.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0058.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0059.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0060.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0061.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0062.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0063.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0064.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0065.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0066.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0067.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0068.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0069.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0070.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0071.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0072.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0012
+wikimedia_0073.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0012
+wikimedia_0074.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0075.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0076.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0077.jpg,cor[python_local],"{""cor"": [""Descoloração"", ""Desbotamento""]}",,0.0
+wikimedia_0078.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0032
+wikimedia_0079.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0080.tif,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0081.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0082.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0083.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0084.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0104
+wikimedia_0085.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0086.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0087.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0088.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0012
+wikimedia_0089.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0090.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0091.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0092.jpg,cor[python_local],"{""cor"": [""Descoloração"", ""Desbotamento""]}",,0.0
+wikimedia_0093.jpg,cor[python_local],"{""cor"": [""Descoloração"", ""Desbotamento""]}",,0.0
+wikimedia_0094.jpg,cor[python_local],"{""cor"": [""Descoloração"", ""Desbotamento""]}",,0.0
+wikimedia_0095.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0096.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0097.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0124
+wikimedia_0099.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0100.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0101.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0012
+wikimedia_0102.jpg,estrutura[bopbtl] > cor[python_local],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""]}",,0.0092
+wikimedia_0103.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0104
+wikimedia_0104.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0105.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0106.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0107.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0108.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0109.jpg,cor[python_local],"{""cor"": [""Descoloração"", ""Desbotamento""]}",,0.0
+wikimedia_0110.jpg,cor[python_local],"{""cor"": [""Descoloração"", ""Desbotamento""]}",,0.0
+wikimedia_0111.jpg,cor[python_local],"{""cor"": [""Descoloração"", ""Desbotamento""]}",,0.0
+wikimedia_0112.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0113.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0114.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0104
+wikimedia_0115.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0116.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0117.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0032
+wikimedia_0118.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0119.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0012
+wikimedia_0120.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0121.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0122.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0123.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0124.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0125.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0012
+wikimedia_0126.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0127.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0012
+wikimedia_0128.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0129.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0130.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0131.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0132.jpg,cor[python_local],"{""cor"": [""Desbotamento""]}",,0.0
+wikimedia_0133.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0134.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0135.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0137.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0012
+wikimedia_0138.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0139.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0140.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0141.jpg,estrutura[bopbtl] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""textura"": [""Ruído/Granulação""]}",,0.0104
+wikimedia_0142.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0143.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0144.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0145.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0146.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0147.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0148.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0149.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0150.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0151.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0152.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0153.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0154.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0155.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0156.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0157.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0158.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0159.jpg,estrutura[bopbtl] > cor[python_local],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""]}",,0.0092
+wikimedia_0160.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0161.jpg,estrutura[bopbtl] > cor[python_local],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração""]}",,0.0092
+wikimedia_0162.jpg,estrutura[bopbtl] > cor[python_local],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração""]}",,0.0092
+wikimedia_0163.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0164.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0165.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0166.jpg,(nada a fazer),{},,0
+wikimedia_0167.tif,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0168.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0169.tif,estrutura[bopbtl] > cor[python_local],"{""estrutura"": [""Dobra/Vinco""], ""cor"": [""Desbotamento""]}",,0.0092
+wikimedia_0170.tif,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0032
+wikimedia_0171.tif,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0172.tif,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0173.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0174.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0175.tif,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0176.tif,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0177.tif,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0012
+wikimedia_0178.tif,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0179.tif,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0124
+wikimedia_0180.tif,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0181.tif,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0124
+wikimedia_0182.tif,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0183.tif,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0184.tif,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0185.tif,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0186.tif,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0187.tif,estrutura[bopbtl] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Mancha""], ""textura"": [""Ruído/Granulação""]}",,0.0124
+wikimedia_0188.tif,estrutura[bopbtl] > textura[codeformer],"{""estrutura"": [""Rasgo""], ""textura"": [""Ruído/Granulação""]}",,0.0124
+wikimedia_0189.tiff,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0124
+wikimedia_0190.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0191.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0192.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0193.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0194.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0195.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0012
+wikimedia_0196.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0197.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0198.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0199.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0200.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0201.jpg,estrutura[bopbtl] > cor[python_local],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""]}",,0.0092
+wikimedia_0202.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0203.png,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0204.tif,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0124
+wikimedia_0205.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0206.jpg,textura[codeformer],"{""textura"": [""Baixa resolução""]}",,0.0032
+wikimedia_0207.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0208.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0209.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0210.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0211.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0212.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0213.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0214.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0215.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0216.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0217.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0218.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0220.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0032
+wikimedia_0221.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0222.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0223.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0124
+wikimedia_0224.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0012
+wikimedia_0225.png,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0226.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0227.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0228.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0229.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0230.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0231.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0124
+wikimedia_0232.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0124
+wikimedia_0233.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0234.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0235.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Rasgo"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0236.jpg,estrutura[bopbtl] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""textura"": [""Ruído/Granulação""]}",,0.0124
+wikimedia_0237.jpg,estrutura[bopbtl] > cor[python_local],"{""estrutura"": [""Rasgo""], ""cor"": [""Desbotamento""]}",,0.0092
+wikimedia_0238.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0124
+wikimedia_0239.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação""]}",,0.0124
+wikimedia_0240.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0241.jpg,cor[python_local],"{""cor"": [""Desbotamento""]}",,0.0
+wikimedia_0242.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0243.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0244.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0245.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0246.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0247.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0248.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0249.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0250.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0032
+wikimedia_0251.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0252.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0253.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0254.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0255.png,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0256.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0012
+wikimedia_0257.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0258.png,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0259.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0260.png,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0261.png,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0262.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0263.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0264.png,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0265.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0266.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0267.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0268.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0269.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0270.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0271.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0272.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0273.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0274.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0275.jpg,textura[real_esrgan],"{""textura"": [""Baixa resolução""]}",,0.0012
+wikimedia_0276.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0032
+wikimedia_0277.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0278.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0279.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0280.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0281.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0282.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0283.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0284.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0104
+wikimedia_0285.jpg,estrutura[bopbtl] > cor[python_local] > textura[codeformer],"{""estrutura"": [""Rasgo""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0124
+wikimedia_0286.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0287.jpg,cor[python_local] > textura[real_esrgan],"{""cor"": [""Desbotamento""], ""textura"": [""Ruído/Granulação"", ""Baixa resolução""]}",,0.0012
+wikimedia_0288.jpg,estrutura[bopbtl] > cor[python_local],"{""estrutura"": [""Dobra/Vinco"", ""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""]}",,0.0092
+wikimedia_0289.jpg,cor[python_local],"{""cor"": [""Desbotamento""]}",,0.0
+wikimedia_0290.jpg,estrutura[bopbtl] > cor[python_local],"{""estrutura"": [""Rasgo""], ""cor"": [""Desbotamento""]}",,0.0092
+wikimedia_0291.jpg,cor[python_local] > textura[codeformer],"{""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0032
+brasiliana_0024.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Mancha""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
+wikimedia_0037.jpg,estrutura[bopbtl] > cor[python_local] > textura[real_esrgan],"{""estrutura"": [""Rasgo"", ""Dobra/Vinco""], ""cor"": [""Descoloração"", ""Desbotamento""], ""textura"": [""Baixa resolução""]}",,0.0104
